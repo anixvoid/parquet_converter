@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+build/
+dist/
+*.egg
+.venv/
+venv/
+env/
+
+# Tests, linters, coverage
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Generated data and user presets
+*.parquet
+*.parquet.tmp
+*.settings.json
+python_functions.json
+python_functions_export.json
+*.log
